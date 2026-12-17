@@ -18,7 +18,7 @@ Each file is filtered as a **continuous** recording before it is cut into pieces
 | Notch | 59–61 Hz and 119–121 Hz | the mains hum and its harmonic |
 | Demean | — | subtracts the average of each channel |
 
-ERPs get an extra 30 Hz low-pass later (see [Apply](26-Apply-and-branches.md)).
+ERPs get an extra 30 Hz low-pass later (see [Apply](26-Step4-Apply-and-branches.md)).
 
 ### Why 1 Hz?
 
@@ -58,7 +58,7 @@ Example: in EEG-24 6-month, `EXG8` reads 0.2 µV in all 9 files (not connected) 
 
 ### Why the reference matters
 
-Subtracting the forehead lead puts that lead's blinks into **every** channel, upside down, because blinks are strong there. That is the reason the artifact detection described in [Step 2b](23-Artifact-windows.md) works on a copy with the shared part removed.
+Subtracting the forehead lead puts that lead's blinks into **every** channel, upside down, because blinks are strong there. That is the reason the artifact detection described in [Step 2b](23-Step2b-Artifact-windows.md) works on a copy with the shared part removed.
 
 ## 3. What is kept
 

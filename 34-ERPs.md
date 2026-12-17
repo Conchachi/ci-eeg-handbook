@@ -15,7 +15,7 @@ Code: `run_erp` and helper functions in `postprocess_pipeline.m`. The measures f
 | **P2** | 150–250 ms | positive wave after N1 |
 | **MMN** (mismatch negativity) | 100–300 ms | the **deviant minus standard** difference; reflects detection of a change |
 
-The ERP is the average of many epochs (see [Branch B](26-Apply-and-branches.md)). Negative is plotted up, as is convention in this field.
+The ERP is the average of many epochs (see [Branch B](26-Step4-Apply-and-branches.md)). Negative is plotted up, as is convention in this field.
 
 ## How amplitude and latency are measured
 

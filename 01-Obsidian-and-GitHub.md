@@ -33,7 +33,7 @@ The handbook is a folder of plain markdown files. **GitHub** stores and versions
 ## Editing rules
 
 - One idea per note; link to other notes instead of repeating them.
-- File names: numbered prefix + short words, no spaces (`24-ICA.md`). The number keeps them in reading order.
+- File names: numbered prefix + short words, no spaces (`24-Step2c-ICA.md`). The number keeps them in reading order.
 - When a note quotes a number from the code (threshold, window, filter), name the file or function it came from so the next person can check it.
 - Mark guesses **(check)**. Do not present an inference as a fact.
 - **Study IDs only.** No names, no dates tied to a person, no screenshots showing identifiers.

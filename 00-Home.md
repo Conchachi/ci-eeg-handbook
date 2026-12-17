@@ -17,14 +17,14 @@ This handbook explains, from the beginning, how a raw EEG recording from this st
 2. [The study and the recordings](11-Study-and-recordings.md) — who is recorded, what they hear, which electrodes exist.
 3. [Pipeline overview](20-Pipeline-overview.md) — the whole path on one page.
 4. The steps, in order:
-   - [Step 1 — Find recordings (manifest)](21-Find-recordings.md)
-   - [Step 2a — Load, filter, re-reference](22-Load-filter-reference.md)
-   - [Step 2b — Artifact windows and bad channels](23-Artifact-windows.md)
-   - [Step 2c — ICA](24-ICA.md)
-   - [Step 3 — Reviewing components](25-Reviewing-components.md)
-   - [Step 4 — Apply: the three branches](26-Apply-and-branches.md)
+   - [Step 1 — Find recordings (manifest)](21-Step1-Find-recordings.md)
+   - [Step 2a — Load, filter, re-reference](22-Step2a-Load-filter-reference.md)
+   - [Step 2b — Artifact windows and bad channels](23-Step2b-Artifact-windows.md)
+   - [Step 2c — ICA](24-Step2c-ICA.md)
+   - [Step 3 — Reviewing components](25-Step3-Reviewing-components.md)
+   - [Step 4 — Apply: the three branches](26-Step4-Apply-and-branches.md)
 5. The analyses that use the cleaned data:
-   - [Analyses overview](30-Analyses-overview.md)
+   - [Analyses overview](30-Step5-Analyses-overview.md)
    - [1/f slope (aperiodic activity)](31-Aperiodic-1f.md)
    - [Vigilance (alertness) scoring](32-Vigilance.md)
    - [Alpha, theta and listening effort](33-Alpha-theta-effort.md)

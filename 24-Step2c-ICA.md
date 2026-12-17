@@ -34,12 +34,12 @@ Sentence recordings (IEEE/SNR) have 4-second epochs every 4 seconds, which cover
 ## Why ICA is hard here
 
 > [!IMPORTANT]
-> With only five scalp electrodes you get about 11 components in total, and several are eye leads. Studies with 64 or 128 electrodes have about 60 components, which separates sources much better and lets them recognise an implant artifact from its **scalp map**. We cannot rely on the map, so we lean on **time behaviour** (time-locked to the sound, very early onset) and **spectrum** (see [Reviewing components](25-Reviewing-components.md)).
+> With only five scalp electrodes you get about 11 components in total, and several are eye leads. Studies with 64 or 128 electrodes have about 60 components, which separates sources much better and lets them recognise an implant artifact from its **scalp map**. We cannot rely on the map, so we lean on **time behaviour** (time-locked to the sound, very early onset) and **spectrum** (see [Reviewing components](25-Step3-Reviewing-components.md)).
 
 ## What can go wrong
 
 - A component may **mix** artifact and brain. Removing it then removes some brain signal.
 - Too little clean data gives unstable components.
 - Different computers can give slightly different components.
-- Heavy blinking removed **before** ICA starves it of blink examples (see [Artifact windows](23-Artifact-windows.md)).
+- Heavy blinking removed **before** ICA starves it of blink examples (see [Artifact windows](23-Step2b-Artifact-windows.md)).
 - The components are **renumbered** every time a visit is recomputed; old decisions do not carry over.

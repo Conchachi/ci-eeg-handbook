@@ -36,11 +36,11 @@ flowchart TD
 
 | # | Step | Command | What you get |
 |---|---|---|---|
-| 1 | [Find recordings](21-Find-recordings.md) | `combined_pipeline('update')` | a file list (manifest); uncertain files are **parked** with a reason |
-| 2 | Compute: [load/filter/reference](22-Load-filter-reference.md), [artifact windows](23-Artifact-windows.md), [ICA](24-ICA.md) | `combined_pipeline('compute', 'EEG-23', 'preop')` | cleaned prep files, 2 ICAs, figures, 2 decision files with suggestions |
-| 3 | [Review components](25-Reviewing-components.md) | in the app's Review tab, or edit the CSVs | your keep/reject decisions + sign-off |
-| 4 | [Apply](26-Apply-and-branches.md) | `combined_pipeline('apply', 'EEG-23', 'preop')` | the three output branches |
-| 5 | [Analyses](30-Analyses-overview.md) | `postprocess_pipeline('all')` | result tables and figures |
+| 1 | [Find recordings](21-Step1-Find-recordings.md) | `combined_pipeline('update')` | a file list (manifest); uncertain files are **parked** with a reason |
+| 2 | Compute: [load/filter/reference](22-Step2a-Load-filter-reference.md), [artifact windows](23-Step2b-Artifact-windows.md), [ICA](24-Step2c-ICA.md) | `combined_pipeline('compute', 'EEG-23', 'preop')` | cleaned prep files, 2 ICAs, figures, 2 decision files with suggestions |
+| 3 | [Review components](25-Step3-Reviewing-components.md) | in the app's Review tab, or edit the CSVs | your keep/reject decisions + sign-off |
+| 4 | [Apply](26-Step4-Apply-and-branches.md) | `combined_pipeline('apply', 'EEG-23', 'preop')` | the three output branches |
+| 5 | [Analyses](30-Step5-Analyses-overview.md) | `postprocess_pipeline('all')` | result tables and figures |
 
 `combined_pipeline('status')` rewrites `pipeline_status.csv`: one row per visit with the **next step**. `combined_pipeline('batch')` does only what is due and never repeats finished work.
 

@@ -11,7 +11,7 @@ Everything in the pipeline is a way of answering one question: **how much of wha
 
 Neurons that fire together create tiny electrical voltages. Electrodes on the scalp pick up a blurred sum of those voltages from millions of neurons. The unit is the **microvolt (µV)**, one millionth of a volt. Typical scalp EEG is tens of µV.
 
-An electrode never measures voltage on its own. It measures a **difference between two points**: the electrode and a **reference**. Change the reference and every channel changes. See [Load, filter, re-reference](22-Load-filter-reference.md).
+An electrode never measures voltage on its own. It measures a **difference between two points**: the electrode and a **reference**. Change the reference and every channel changes. See [Load, filter, re-reference](22-Step2a-Load-filter-reference.md).
 
 ## Channels, electrodes and montage
 
@@ -39,7 +39,7 @@ A **filter** keeps some frequencies and removes others.
 - **Low-pass:** removes fast activity (muscle). We use 40 Hz, and 30 Hz for ERPs.
 - **Notch:** removes one narrow band, here the 60 Hz mains hum (and its 120 Hz harmonic).
 
-See [Load, filter, re-reference](22-Load-filter-reference.md) for what each does to the data and why the cutoffs were chosen.
+See [Load, filter, re-reference](22-Step2a-Load-filter-reference.md) for what each does to the data and why the cutoffs were chosen.
 
 ## What "drift" means
 
@@ -68,11 +68,11 @@ An **artifact** is anything recorded that is not brain activity.
 | Mains | 60 Hz power line | a clean 60 Hz line |
 | **Cochlear implant (CI) artifact** | the implant's electric stimulation | time-locked to the sound, sharp, can look like a brain response |
 
-The CI artifact is the special problem of this study. It is the reason so much of the pipeline exists. See [ICA](24-ICA.md) and [Reviewing components](25-Reviewing-components.md).
+The CI artifact is the special problem of this study. It is the reason so much of the pipeline exists. See [ICA](24-Step2c-ICA.md) and [Reviewing components](25-Step3-Reviewing-components.md).
 
 ## Independent Component Analysis (ICA), in one paragraph
 
-With several channels you can ask: *which mixture of channels is behaving like one independent source?* ICA does this. It splits the channels into **components**, each with a **weight map** (how strongly it shows up on each electrode) and a **time course**. A blink becomes one component; a CI artifact may become another; brain rhythms form the rest. You then **remove the artifact components** and rebuild the channels without them. The catch: ICA works better with more channels. With five scalp electrodes we have little to work with. Full details in [ICA](24-ICA.md).
+With several channels you can ask: *which mixture of channels is behaving like one independent source?* ICA does this. It splits the channels into **components**, each with a **weight map** (how strongly it shows up on each electrode) and a **time course**. A blink becomes one component; a CI artifact may become another; brain rhythms form the rest. You then **remove the artifact components** and rebuild the channels without them. The catch: ICA works better with more channels. With five scalp electrodes we have little to work with. Full details in [ICA](24-Step2c-ICA.md).
 
 ## Why reproducibility is a concern
 
