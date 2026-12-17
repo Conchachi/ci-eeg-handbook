@@ -1,4 +1,4 @@
-# EEG Handbook
+# CI EEG Handbook
 
 A beginner's guide to the EEG analysis pipeline of the Jiam / Barrett lab's cochlear implant study. It explains, from no background, how a raw recording becomes a result: what each step does, why, the exact settings, and what can go wrong.
 
