@@ -38,10 +38,11 @@ The good stretches become the "good" mask used everywhere downstream: ICA traini
 
 For most recordings 5–15% of the data is removed (median across visits is about 10%). In some visits it is far more — see below.
 
-> [!WARNING]
-> **Known issue: Fz and blinks.** In a few visits (EEG-23 preop, EEG-19 1mo, NH-10, EEG-09 preop, EEG-22 1mo, …) most of the recording is removed. The cause found so far: after the shared signal is removed, **Fz still carries part of each blink** (it is closest to the eyes) while Cz, C3 and C4 are quiet, so Fz alone triggers the 8 × MAD threshold at every blink. The 1-second padding on both sides then turns each blink into ≥2 seconds of lost data, and gaps shorter than 2 s are dropped. In EEG-23 preop's vowel oddball recording 95% was removed, leaving 2 clean epochs and an error at apply time (`there are no trials in the input data`).
-> Details and options: [Known issues](40-Known-issues.md).
+> [!NOTE]
+> **Blink-aware detection (from 17 Dec 2026, commit `d9ebc0e`).** Fz keeps part of every blink after the shared signal is removed, and it alone used to cross the threshold at each blink; the 1-second padding then turned each blink into at least 2 s of lost data. In EEG-23 preop only 37% of the data survived, the vowel oddball recording kept 5%, and apply failed with `there are no trials in the input data`.
+> **Now:** a threshold crossing within **0.25 s of a large vertical-eye deflection** (VEOG = Fpz − mean(LO1, LO2), larger than median + 5 robust SD of its absolute value) is **not counted**. Blinks stay in the data and ICA removes them. Electrode pops and movement are still caught. `combined_pipeline('compute', id, visit, struct('blink_aware', false))` restores the earlier rule.
+> **Visits computed before this date used the earlier rule** and must be recomputed (and their components reviewed again) to match. Details and test results: [Known issues](40-Known-issues.md).
 
 ## Where this differs from common practice
 
-Most published pipelines leave blinks in the data, let ICA learn and remove them, and apply amplitude thresholds **after** ICA. Ours flags windows **before** ICA with a detector that sees blinks in Fz. See [Literature and other labs](50-Literature.md).
+Most published pipelines leave blinks in the data, let ICA learn and remove them, and apply amplitude thresholds **after** ICA. Ours still flags windows **before** ICA, but since 17 Dec 2026 it ignores blinks (see above). A post-ICA amplitude check on all four channels, as HAPPE and MADE do, has not been added. See [Literature and other labs](50-Literature.md).

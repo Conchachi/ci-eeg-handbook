@@ -3,7 +3,7 @@ title: EEG Handbook — Home
 tags: [eeg, handbook, index]
 ---
 
-# EEG Handbook (Jiam / Barrett lab, cochlear implant EEG study)
+# EEG Handbook (Jiam lab, cochlear implant EEG study)
 
 This handbook explains, from the beginning, how a raw EEG recording from this study becomes a result in a figure or a statistics table. It assumes **no background in EEG, signal processing or MATLAB**. Each note explains one component: what it is, why it exists, exactly what our code does, and what can go wrong.
 
